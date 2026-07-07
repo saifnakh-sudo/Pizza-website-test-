@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizza Express | Delicious Pizza Delivered Fast</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container navbar">
+            <h1 class="logo">🍕 Pizza<span>Express</span></h1>
+            <nav>
+                <ul>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#cart" class="cart-link">Cart (<span id="cart-count">0</span>)</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container hero-content">
+            <h2>Hot & Fresh Pizza Delivered to Your Doorstep</h2>
+            <p>Craving something delicious? Choose from our premium selection of fresh ingredients and signature crusts.</p>
+            <a href="#menu" class="btn">Order Now</a>
+        </div>
+    </section>
+
+    <main class="container">
+        <section id="menu" class="menu-section">
+            <h3 class="section-title">Our Menu</h3>
+            <div class="pizza-grid">
+                <!-- Pizza Item 1 -->
+                <div class="pizza-card">
+                    <div class="pizza-img-placeholder">🍕</div>
+                    <div class="pizza-info">
+                        <h4>Classic Margherita</h4>
+                        <p class="description">Fresh mozzarella, tomato sauce, and fresh basil leaves on a crispy thin crust.</p>
+                        <div class="pizza-footer">
+                            <span class="price">$12.99</span>
+                            <button class="btn-sm add-to-cart" data-id="1" data-name="Classic Margherita" data-price="12.99">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pizza Item 2 -->
+                <div class="pizza-card">
+                    <div class="pizza-img-placeholder">🍖</div>
+                    <div class="pizza-info">
+                        <h4>Pepperoni Feast</h4>
+                        <p class="description">Loaded with double pepperoni, extra mozzarella cheese, and signature herb sauce.</p>
+                        <div class="pizza-footer">
+                            <span class="price">$14.99</span>
+                            <button class="btn-sm add-to-cart" data-id="2" data-name="Pepperoni Feast" data-price="14.99">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pizza Item 3 -->
+                <div class="pizza-card">
+                    <div class="pizza-img-placeholder">🫑</div>
+                    <div class="pizza-info">
+                        <h4>Vegetarian Supreme</h4>
+                        <p class="description">Bell peppers, sweetcorn, red onions, mushrooms, and black olives.</p>
+                        <div class="pizza-footer">
+                            <span class="price">$13.50</span>
+                            <button class="btn-sm add-to-cart" data-id="3" data-name="Vegetarian Supreme" data-price="13.50">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pizza Item 4 -->
+                <div class="pizza-card">
+                    <div class="pizza-img-placeholder">🔥</div>
+                    <div class="pizza-info">
+                        <h4>Spicy BBQ Chicken</h4>
+                        <p class="description">Grilled chicken, red onions, spicy jalapeños, and smoky BBQ sauce base.</p>
+                        <div class="pizza-footer">
+                            <span class="price">$15.99</span>
+                            <button class="btn-sm add-to-cart" data-id="4" data-name="Spicy BBQ Chicken" data-price="15.99">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="cart" class="cart-section">
+            <h3 class="section-title">Your Shopping Cart</h3>
+            <div class="cart-container">
+                <div class="cart-items" id="cart-items-list">
+                    <p class="empty-message">Your cart is empty. Choose a delicious pizza above to get started!</p>
+                </div>
+                <div class="cart-summary">
+                    <h4>Order Summary</h4>
+                    <div class="summary-row">
+                        <span>Subtotal:</span>
+                        <span id="subtotal">$0.00</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Delivery Fee:</span>
+                        <span id="delivery-fee">$3.50</span>
+                    </div>
+                    <div class="summary-row total-row">
+                        <span>Total:</span>
+                        <span id="total-price">$0.00</span>
+                    </div>
+                    
+                    <form id="checkout-form" class="checkout-form">
+                        <h4>Delivery Address</h4>
+                        <input type="text" id="name" placeholder="Full Name" required>
+                        <input type="text" id="phone" placeholder="Phone Number" required>
+                        <textarea id="address" placeholder="Delivery Address" rows="3" required></textarea>
+                        <button type="submit" class="btn btn-block" id="checkout-btn" disabled>Place Order</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 PizzaExpress. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
